@@ -1,2 +1,58 @@
-# THM-PT1-Handbook
-Independent TryHackMe PT1 study handbook featuring syllabus-aligned notes, cybersecurity tool references, practical concepts, checklists, and reporting templates for certification preparation.
+# THM PT1 Handbook
+
+Independent, offline-first reference for the 2026 TryHackMe Junior Penetration Tester pathway: original concepts, local tool references, interpretation examples, revision questions and reporting templates.
+
+**Unofficial study project — not affiliated with TryHackMe.** No exam answers, flags or confidential data. Confirm current exam rules before consulting notes during an exam.
+
+## Start here
+
+- Download [index.html](index.html) and open it in your browser, or download the repository ZIP. The handbook works offline.
+- Search by concept, chapter or tool, filter topics and mark chapters reviewed.
+- Use Print / Save as PDF to create a printable copy.
+- [Tool reference](reference/tools.md) · [Ports](reference/ports.md) · [Revision questions](reference/revision.md)
+- [Finding template](templates/finding.md) · [Study log](templates/study-log.md)
+
+## Learning path
+
+- [01 · Security foundations](chapters/01-security-foundations.md) — Threats, vulnerabilities and security objectives
+- [02 · Assessment planning](chapters/02-assessment-planning.md) — Scoping, authorization and methodology
+- [03 · Network context](chapters/03-network-context.md) — DNS, protocols, addressing and service records
+- [04 · Nmap output interpretation](chapters/04-nmap-output-interpretation.md) — Service states and evidence quality
+- [05 · Web application foundations](chapters/05-web-application-foundations.md) — HTTP, browser behavior and modern stacks
+- [06 · Burp Suite and HTTP analysis](chapters/06-burp-suite-and-http-analysis.md) — Message inspection and evidence
+- [07 · Web vulnerability concepts I](chapters/07-web-vulnerability-concepts-i.md) — Injection, cross-site threats and access control
+- [08 · Web vulnerability concepts II](chapters/08-web-vulnerability-concepts-ii.md) — Sessions, file handling and APIs
+- [09 · Vulnerability knowledge](chapters/09-vulnerability-knowledge.md) — Advisories, scanners and validation
+- [10 · OWASP and secure design](chapters/10-owasp-and-secure-design.md) — Risk categories and controls
+- [11 · Password and identity security](chapters/11-password-and-identity-security.md) — Password storage and abuse resistance
+- [12 · Exploitability and impact](chapters/12-exploitability-and-impact.md) — Conceptual validation and evidence
+- [13 · Host and privilege boundaries](chapters/13-host-and-privilege-boundaries.md) — Linux and Windows permissions
+- [14 · Active Directory security](chapters/14-active-directory-security.md) — Directory objects, authentication and trust
+- [15 · Specialized security domains](chapters/15-specialized-security-domains.md) — Wireless, mobile, cloud, AI and development
+- [16 · Python scripting foundations](chapters/16-python-scripting-foundations.md) — Local parsing and reproducible reports
+- [17 · Reporting and retesting](chapters/17-reporting-and-retesting.md) — Professional evidence, severity and remediation
+- [18 · Capstone and revision](chapters/18-capstone-and-revision.md) — Integrated learning and time management
+
+## Suggested study routine
+
+Read the chapter, complete the corresponding assigned room independently, record original notes, and test comprehension. Use current official resources for version-specific details.
+
+## Sources
+
+- [Jr Penetration Tester pathway](https://tryhackme.com/path/outline/jrpenetrationtester)
+- [PT1 certification overview](https://tryhackme.com/certification/junior-penetration-tester)
+- [PT1 exam training objectives](https://help.tryhackme.com/en/articles/11172303-pt1-training-content)
+- [TryHackMe exam integrity](https://help.tryhackme.com/en/articles/10625074-cheating)
+- [OWASP Top 10](https://owasp.org/Top10/)
+- [OWASP Testing Guide](https://owasp.org/www-project-web-security-testing-guide/)
+- [Nmap Reference Guide](https://nmap.org/book/man.html)
+- [Burp Suite Documentation](https://portswigger.net/burp/documentation)
+- [Wireshark User Guide](https://www.wireshark.org/docs/wsug_html_chunked/)
+- [MITRE CWE](https://cwe.mitre.org/)
+- [FIRST CVSS](https://www.first.org/cvss/)
+- [Microsoft Learn](https://learn.microsoft.com/)
+- [Python Documentation](https://docs.python.org/3/)
+
+## License
+
+See [LICENSE](LICENSE). Third-party marks and references remain their respective owners' property. Contributions should be original and educational, without confidential or restricted material.
