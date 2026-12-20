@@ -1,6 +1,18 @@
-# 18 · Capstone and revision
+# 18 · Jr Pentester Challenges
 
 **Focus:** Integrated learning and time management
+
+## Official pathway rooms
+
+The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.
+
+- **Domino** — Complete the official practice challenge; record original lessons.
+- **Silent Monitor** — Complete the official practice challenge; reflect on evidence quality.
+- **Dead Drop** — Complete the official practice challenge; document learning gaps without results.
+- **Operation Promotion** — Complete the official practice challenge; focus your review on security boundaries.
+- **Operation Coldstart** — Complete the official practice challenge; review reasoning and reporting.
+- **Net Sec Challenge** — Complete the official practice challenge; review network fundamentals and interpretation.
+- **Interceptor** — Complete the official practice challenge; summarize concepts and corrective learning.
 
 ## Concepts
 

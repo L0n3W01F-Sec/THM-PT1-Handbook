@@ -1,6 +1,15 @@
-# 17 · Reporting and retesting
+# 17 · Pentesting Methodologies and Reporting
 
 **Focus:** Professional evidence, severity and remediation
+
+## Official pathway rooms
+
+The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.
+
+- **Threat Modeling for Pentesters** — Describe assets, trust boundaries, threat scenarios and mitigations.
+- **Planning and Scoping** — Document authorized systems, methods, limits and communications.
+- **Writing Pentest Reports** — Write clear, reproducible evidence, risk rationale and practical remediation.
+- **Re-Testing** — Define verification criteria and document corrected or remaining issues.
 
 ## Concepts
 

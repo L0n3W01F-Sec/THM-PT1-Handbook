@@ -1,6 +1,16 @@
-# 05 · Web application foundations
+# 05 · Web Application Security Fundamentals
 
 **Focus:** HTTP, browser behavior and modern stacks
+
+## Official pathway rooms
+
+The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.
+
+- **Walking An Application** — Identify screens, roles, requests and application trust boundaries.
+- **Content Discovery** — Understand exposed versus intended resources and inventory completeness.
+- **Modern Web Stacks** — Differentiate browser, backend, API, identity and storage layers.
+- **Web Server Attacks - I** — Understand common web server configuration weaknesses and hardening.
+- **Web Server Attacks - II** — Relate server exposure, patching and permissions to security risk.
 
 ## Concepts
 

@@ -1,6 +1,16 @@
-# 11 · Password and identity security
+# 11 · Password Attacks
 
 **Focus:** Password storage and abuse resistance
+
+## Official pathway rooms
+
+The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.
+
+- **Phishing Basics** — Recognize social engineering indicators and reporting procedures.
+- **Hydra** — Understand online credential-guessing risk, scope and authentication defenses.
+- **Introduction to Wordlists** — Explain candidate-list concepts and the risks of weak or reused credentials.
+- **Password Cracking** — Explain password hashes, salts, KDFs and offline guessing resistance.
+- **Checkmate** — Complete the assigned exercise independently and write a conceptual reflection.
 
 ## Concepts
 

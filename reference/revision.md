@@ -2,7 +2,7 @@
 
 Practice questions, not actual certification questions.
 
-## 01. Security foundations
+## 01. Start Your Cyber Security Journey
 
 **Q:** Does a vulnerability automatically imply high risk?
 
@@ -12,7 +12,7 @@ No. Exposure, likelihood, business impact and existing controls matter.
 
 </details>
 
-## 02. Assessment planning
+## 02. Penetration Testing Foundations
 
 **Q:** What if a production dependency is unexpectedly discovered?
 
@@ -22,7 +22,7 @@ Stop testing that dependency and request explicit approval.
 
 </details>
 
-## 03. Network context
+## 03. Network Reconnaissance
 
 **Q:** Does port 443 prove HTTPS is running?
 
@@ -32,7 +32,7 @@ No. Protocols and ports are conventions, so corroborate identity.
 
 </details>
 
-## 04. Nmap output interpretation
+## 04. Nmap
 
 **Q:** Why is filtered not proof of a secure host?
 
@@ -42,7 +42,7 @@ It only describes visibility from the observation point.
 
 </details>
 
-## 05. Web application foundations
+## 05. Web Application Security Fundamentals
 
 **Q:** Does hiding a button enforce access control?
 
@@ -52,7 +52,7 @@ No. The server must make the authorization decision.
 
 </details>
 
-## 06. Burp Suite and HTTP analysis
+## 06. Burp Suite
 
 **Q:** Does a response-length difference alone prove a vulnerability?
 
@@ -62,7 +62,7 @@ No. Dynamic content, caching, and errors may all change response size.
 
 </details>
 
-## 07. Web vulnerability concepts I
+## 07. Web Application Vulnerabilities I
 
 **Q:** What distinguishes IDOR from authentication failure?
 
@@ -72,7 +72,7 @@ IDOR concerns authorization to an object; a caller might already be authenticate
 
 </details>
 
-## 08. Web vulnerability concepts II
+## 08. Web Application Vulnerabilities II
 
 **Q:** What belongs on every object retrieval API?
 
@@ -82,7 +82,7 @@ Server-side authorization for the caller and requested object.
 
 </details>
 
-## 09. Vulnerability knowledge
+## 09. Vulnerability Knowledge
 
 **Q:** Is CVSS the same as business risk?
 
@@ -92,7 +92,7 @@ No. CVSS is technical severity; business context also affects prioritization.
 
 </details>
 
-## 10. OWASP and secure design
+## 10. OWASP Top 10 (2025)
 
 **Q:** Does passing an OWASP checklist prove security?
 
@@ -102,7 +102,7 @@ No. Checklists improve coverage but cannot establish absence of every weakness.
 
 </details>
 
-## 11. Password and identity security
+## 11. Password Attacks
 
 **Q:** Why is a fast general-purpose hash inappropriate on its own for password storage?
 
@@ -112,7 +112,7 @@ It permits inexpensive candidate comparison; a salted password KDF increases com
 
 </details>
 
-## 12. Exploitability and impact
+## 12. Metasploit and Exploitation
 
 **Q:** Why not infer exploit success from version alone?
 
@@ -122,7 +122,7 @@ Configuration, prerequisites and controls may prevent the weakness from being re
 
 </details>
 
-## 13. Host and privilege boundaries
+## 13. Privilege Escalation
 
 **Q:** Does membership in an administrator group always mean a process is elevated?
 
@@ -132,7 +132,7 @@ No. The current token and OS controls determine effective access.
 
 </details>
 
-## 14. Active Directory security
+## 14. Active Directory Security Testing Basics
 
 **Q:** What is the difference between an SPN and a service account?
 
@@ -142,7 +142,7 @@ An SPN identifies a service instance; a service account is a principal under whi
 
 </details>
 
-## 15. Specialized security domains
+## 15. Specialized Domains
 
 **Q:** Does provider certification establish security of customer configurations?
 
@@ -152,7 +152,7 @@ No. Customer-controlled identity and configuration remain separate responsibilit
 
 </details>
 
-## 16. Python scripting foundations
+## 16. Python Scripting Basics
 
 **Q:** Why separate parsing from reporting?
 
@@ -162,7 +162,7 @@ It improves testability, reuse and validation.
 
 </details>
 
-## 17. Reporting and retesting
+## 17. Pentesting Methodologies and Reporting
 
 **Q:** When is a finding fixed?
 
@@ -172,7 +172,7 @@ When agreed retest evidence demonstrates that the relevant behavior is corrected
 
 </details>
 
-## 18. Capstone and revision
+## 18. Jr Pentester Challenges
 
 **Q:** What makes a useful practice note?
 

@@ -1,6 +1,15 @@
-# 03 · Network context
+# 03 · Network Reconnaissance
 
 **Focus:** DNS, protocols, addressing and service records
+
+## Official pathway rooms
+
+The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.
+
+- **Passive Reconnaissance** — Explain publicly available network context and provenance.
+- **Active Reconnaissance** — Distinguish active observations from passive research and understand authorization requirements.
+- **Protocols and Servers** — Recognize common service roles, transport protocols and conventional ports.
+- **Protocols and Servers 2** — Explain how secure protocol configurations, authentication and encryption reduce risk.
 
 ## Concepts
 

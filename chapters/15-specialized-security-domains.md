@@ -1,6 +1,17 @@
-# 15 · Specialized security domains
+# 15 · Specialized Domains
 
 **Focus:** Wireless, mobile, cloud, AI and development
+
+## Official pathway rooms
+
+The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.
+
+- **Wireless Security** — Review authentication, encryption and network isolation.
+- **Mobile Application Security** — Understand app permissions, local data and server-side security.
+- **Cloud Security Fundamentals** — Explain shared responsibility, identity and configuration risk.
+- **LLM Pentesting** — Recognize AI trust boundaries, prompt injection, sensitive data exposure and governance controls.
+- **The Blue Team Perspective** — Understand detection, incident response and evidence preservation.
+- **DevSecOps Basics** — Describe secure development, dependency checks and secret management.
 
 ## Concepts
 

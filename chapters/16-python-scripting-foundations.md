@@ -1,6 +1,15 @@
-# 16 · Python scripting foundations
+# 16 · Python Scripting Basics
 
 **Focus:** Local parsing and reproducible reports
+
+## Official pathway rooms
+
+The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.
+
+- **Python: Simple Demo** — Read and run a small local educational script.
+- **Python: Core Concepts** — Understand variables, data structures, conditionals and loops.
+- **Python: Building Scripts** — Use functions, input validation, error handling and local file processing.
+- **Python: Pentesting Scripts** — Practice local analysis of fictional security data and reproducible reporting.
 
 ## Concepts
 

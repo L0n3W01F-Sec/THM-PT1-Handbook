@@ -1,6 +1,15 @@
-# 04 · Nmap output interpretation
+# 04 · Nmap
 
 **Focus:** Service states and evidence quality
+
+## Official pathway rooms
+
+The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.
+
+- **Nmap Live Host Discovery** — Interpret host availability and distinguish non-response from confirmed absence.
+- **Nmap Basic Port Scans** — Interpret conventional port states and service labels.
+- **Nmap Advanced Port Scans** — Understand scan-state ambiguity, filtering and observation-point limitations.
+- **Nmap Post Port Scans** — Understand service metadata, output formats and evidence quality.
 
 ## Concepts
 

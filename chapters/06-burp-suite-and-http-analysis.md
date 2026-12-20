@@ -1,6 +1,16 @@
-# 06 · Burp Suite and HTTP analysis
+# 06 · Burp Suite
 
 **Focus:** Message inspection and evidence
+
+## Official pathway rooms
+
+The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.
+
+- **Burp Suite: The Basics** — Understand proxy setup concepts, history and safe project handling.
+- **Burp Suite: Repeater** — Explain individual request inspection and response comparison in an approved lab.
+- **Burp Suite: Intruder** — Understand automated request variation conceptually, authorization and rate-limit implications.
+- **Burp Suite: Other Modules** — Distinguish Decoder, Comparer and other analysis features.
+- **Burp Suite: Extensions** — Review extension provenance, permissions and compatibility.
 
 ## Concepts
 

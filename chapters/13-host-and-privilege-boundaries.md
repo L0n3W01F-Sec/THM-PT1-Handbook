@@ -1,6 +1,18 @@
-# 13 · Host and privilege boundaries
+# 13 · Privilege Escalation
 
 **Focus:** Linux and Windows permissions
+
+## Official pathway rooms
+
+The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.
+
+- **Host-Server Configuration Reviews** — Assess configuration ownership, permissions and secure defaults.
+- **Linux Privilege Escalation: Enumeration** — Understand Linux identities, permissions and local configuration evidence.
+- **Linux Privilege Escalation: Basics** — Describe effective privileges and defensive least privilege controls.
+- **Linux Privilege Escalation: Automation** — Understand automated review output, limitations and false positives.
+- **Windows Privilege Escalation** — Explain Windows tokens, groups, ACLs and service identities.
+- **Jump** — Use official practice and retain only an original high-level review.
+- **Windows Jump** — Use official practice and focus on Windows access-control reasoning.
 
 ## Concepts
 

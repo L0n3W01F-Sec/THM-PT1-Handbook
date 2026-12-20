@@ -1,6 +1,14 @@
-# 01 · Security foundations
+# 01 · Start Your Cyber Security Journey
 
 **Focus:** Threats, vulnerabilities and security objectives
+
+## Official pathway rooms
+
+The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.
+
+- **Offensive Security Intro** — Distinguish authorized security assessment from unauthorized activity and understand scope.
+- **Defensive Security Intro** — Describe prevention, detection, response and the defensive value of testing.
+- **Search Skills** — Find trustworthy documentation and evaluate its date, version and authority.
 
 ## Concepts
 
