@@ -4,6 +4,12 @@ Independent, offline-first reference for the 2026 TryHackMe Junior Penetration T
 
 **Unofficial study project — not affiliated with TryHackMe.** No exam answers, flags or confidential data. Confirm current exam rules before consulting notes during an exam.
 
+## Visual quick sheets
+
+[Browse the quick sheet index](quick-sheet-index.md).
+
+Every chapter opens with its own diagram, fast-reference table, tool notes and worked example using fictional data. Open the offline handbook and select **Quick sheet view** to focus on revision rather than long-form theory. Use the official room for assigned practical exercises.
+
 ## Start here
 
 - Download [index.html](index.html) and open it in your browser, or download the repository ZIP. The handbook works offline.

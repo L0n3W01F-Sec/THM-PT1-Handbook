@@ -2,6 +2,52 @@
 
 **Focus:** Scoping, authorization and methodology
 
+## Visual quick sheet
+
+### Assessment lifecycle
+
+```mermaid
+flowchart LR
+  N0["Authorize<br/>Define scope"]
+  N1["Assess<br/>Collect evidence"]
+  N2["Evaluate<br/>Confirm risk"]
+  N3["Report<br/>Recommend fixes"]
+  N4["Retest<br/>Verify changes"]
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+### Fast reference
+
+| Concept / indicator | Meaning | Interpretation or control |
+| --- | --- | --- |
+| In scope | Explicitly approved asset | Record the documented approval. |
+| Out of scope | Unapproved asset/dependency | Stop and request authorization. |
+| Finding candidate | Potential issue | Gather corroboration and record uncertainty. |
+| Confirmed finding | Evidence supports issue | Explain impact and remediation. |
+| Retest | Fix claimed applied | Compare against verification criteria. |
+
+### Tool and command reference
+
+| Tool | Reference | Purpose |
+| --- | --- | --- |
+| Local evidence | `Get-FileHash .; otes.txt -Algorithm SHA256` | Hash your own report evidence. |
+| Local notes | `git diff` | Review changes before publication. |
+
+### Worked example — synthetic data
+
+```text
+Scope: demo-app.example, staging only; production excluded. A staging link unexpectedly points at production.
+```
+
+**Interpretation:** Production remains out of scope. Record the dependency and seek authorization before interacting with it.
+
+**Quick self-check:** Can you write scope, evidence, severity rationale, remediation and retest status without including private data?
+
+Commands are local inspection or offline analysis references. Complete practical training through the corresponding authorized TryHackMe rooms.
+
 ## Official pathway rooms
 
 The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.

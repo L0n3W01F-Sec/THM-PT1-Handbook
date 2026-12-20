@@ -2,6 +2,53 @@
 
 **Focus:** Directory objects, authentication and trust
 
+## Visual quick sheet
+
+### Directory security relationships
+
+```mermaid
+flowchart LR
+  N0["Domain user<br/>Principal"]
+  N1["Group<br/>Membership"]
+  N2["Access rule<br/>Permission"]
+  N3["Resource<br/>Allowed action"]
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+```
+
+### Fast reference
+
+| Concept / indicator | Meaning | Interpretation or control |
+| --- | --- | --- |
+| Domain | Identity and resource boundary | Directory administration and policies. |
+| OU | Administrative grouping | Policy/delegation organization. |
+| Kerberos | Ticket-based authentication | TGT and service ticket concepts. |
+| NTLM | Challenge-response authentication | Legacy authentication risk and protections. |
+| LDAP | Directory access protocol | Search/read access governed by permissions. |
+| SPN | Service instance identifier | Maps service identity for authentication. |
+| ACL / delegation | Effective authorization | Review intended permission and least privilege. |
+
+### Tool and command reference
+
+| Tool | Reference | Purpose |
+| --- | --- | --- |
+| Microsoft AD concepts | Domain, OU, trust | Review official directory architecture. |
+| BloodHound | Relationship graph view | Interpret a fictional relationship graph; a path is not proof of compromise. |
+| Windows PowerShell | `whoami` | Identify the current local session account. |
+
+### Worked example — synthetic data
+
+```text
+Fictional graph: User A → MemberOf → Reviewers → ReadPermission → Document B.
+```
+
+**Interpretation:** The shown relationship indicates read entitlement, not write permission or administrative access.
+
+**Quick self-check:** Can you distinguish authentication protocols, directory queries and ACL decisions?
+
+Commands are local inspection or offline analysis references. Complete practical training through the corresponding authorized TryHackMe rooms.
+
 ## Official pathway rooms
 
 The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.

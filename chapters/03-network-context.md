@@ -2,6 +2,52 @@
 
 **Focus:** DNS, protocols, addressing and service records
 
+## Visual quick sheet
+
+### Network layers
+
+```mermaid
+flowchart TD
+  N0["Application<br/>HTTP, DNS, SSH"]
+  N1["Transport<br/>TCP, UDP"]
+  N2["Network<br/>IPv4, IPv6, routing"]
+  N3["Link<br/>Network interfaces"]
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+```
+
+### Fast reference
+
+| Concept / indicator | Meaning | Interpretation or control |
+| --- | --- | --- |
+| A / AAAA | DNS address records | IPv4 / IPv6 mapping. |
+| MX | Mail exchange record | Where mail is routed. |
+| TCP | Connection-oriented | Reliable ordered byte stream. |
+| UDP | Connectionless | Datagrams without delivery guarantees. |
+| CIDR | Prefix notation | For example, /24 has 256 IPv4 addresses. |
+
+### Tool and command reference
+
+| Tool | Reference | Purpose |
+| --- | --- | --- |
+| Linux | `ip addr` | Inspect your own interface addresses. |
+| Linux | `ip route` | Inspect your own routing table. |
+| PowerShell | `Get-NetIPAddress` | Review configured local addresses. |
+| Wireshark display filter | dns | Review DNS packets in an existing authorized capture. |
+
+### Worked example — synthetic data
+
+```text
+Local interface output (fictional): inet 192.0.2.10/24; default via 192.0.2.1.
+```
+
+**Interpretation:** The first is an illustrative local IPv4/prefix entry; the second identifies a default next hop. These documentation addresses are not an actual test target.
+
+**Quick self-check:** Can you distinguish a host address, a subnet prefix, a gateway and an application protocol?
+
+Commands are local inspection or offline analysis references. Complete practical training through the corresponding authorized TryHackMe rooms.
+
 ## Official pathway rooms
 
 The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.

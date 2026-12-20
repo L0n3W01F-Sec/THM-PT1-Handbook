@@ -2,6 +2,52 @@
 
 **Focus:** Professional evidence, severity and remediation
 
+## Visual quick sheet
+
+### Finding anatomy
+
+```mermaid
+flowchart LR
+  N0["Observation<br/>Verified evidence"]
+  N1["Impact<br/>Business risk"]
+  N2["Fix<br/>Root-cause change"]
+  N3["Retest<br/>Verified result"]
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+```
+
+### Fast reference
+
+| Concept / indicator | Meaning | Interpretation or control |
+| --- | --- | --- |
+| Title | Concise weakness | Avoid unsupported severity claims. |
+| Affected asset | Approved alias | Avoid private identifiers. |
+| Evidence | Verified observation | Separate facts from assumptions. |
+| Risk | Likelihood and impact | Explain rationale and limitations. |
+| Remediation | Root-cause control | Include a specific verification criterion. |
+| Retest | Fixed / partial / open | Record supporting evidence and conditions. |
+
+### Tool and command reference
+
+| Tool | Reference | Purpose |
+| --- | --- | --- |
+| Markdown | templates/finding.md | Use the repository's finding template. |
+| File integrity | `Get-FileHash .; otes.txt -Algorithm SHA256` | Calculate an integrity digest of your own evidence. |
+| Git | `git diff` | Review notes before sharing publicly. |
+
+### Worked example — synthetic data
+
+```text
+Title: Missing object-level access control. Evidence: fictional user accessed another invoice contrary to intended entitlement. Fix: enforce resource-level authorization.
+```
+
+**Interpretation:** The report connects a verified policy violation to the control and retest criterion. Do not claim broader impact than evidence supports.
+
+**Quick self-check:** Could a remediation owner understand and verify the proposed fix without asking for missing context?
+
+Commands are local inspection or offline analysis references. Complete practical training through the corresponding authorized TryHackMe rooms.
+
 ## Official pathway rooms
 
 The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.

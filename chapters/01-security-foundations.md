@@ -2,6 +2,45 @@
 
 **Focus:** Threats, vulnerabilities and security objectives
 
+## Visual quick sheet
+
+### CIA triad
+
+```mermaid
+flowchart LR
+  N0["Confidentiality<br/>Prevent disclosure"]
+  N1["Integrity<br/>Prevent unauthorized change"]
+  N2["Availability<br/>Maintain access"]
+```
+
+### Fast reference
+
+| Concept / indicator | Meaning | Interpretation or control |
+| --- | --- | --- |
+| Unexpected disclosure | Confidentiality | Identify the intended audience and data sensitivity. |
+| Incorrect record change | Integrity | Check write authorization and audit history. |
+| Unavailable service | Availability | Compare normal uptime and dependency status. |
+| Weakness reported | Risk | Separate weakness, likelihood and impact. |
+
+### Tool and command reference
+
+| Tool | Reference | Purpose |
+| --- | --- | --- |
+| Git | `git status` | Identify which personal notes would be included in a commit. |
+| Evidence integrity | `sha256sum notes.txt` | Compare digests of your own saved evidence. |
+
+### Worked example — synthetic data
+
+```text
+Scenario: A fictional public document contains restricted pricing. The asset owner confirms it was intended for staff only.
+```
+
+**Interpretation:** Primary impact: confidentiality. Evidence is the intended visibility versus actual visibility, not a severity guess.
+
+**Quick self-check:** Can you name the affected CIA property, the asset, the weakness and a preventive control?
+
+Commands are local inspection or offline analysis references. Complete practical training through the corresponding authorized TryHackMe rooms.
+
 ## Official pathway rooms
 
 The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.

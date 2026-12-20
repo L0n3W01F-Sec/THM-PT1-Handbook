@@ -2,6 +2,50 @@
 
 **Focus:** Password storage and abuse resistance
 
+## Visual quick sheet
+
+### Password storage and verification
+
+```mermaid
+flowchart LR
+  N0["Password<br/>Input"]
+  N1["Salt + KDF<br/>Slow derivation"]
+  N2["Digest<br/>Protected storage"]
+  N3["Compare<br/>Verify identity"]
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+```
+
+### Fast reference
+
+| Concept / indicator | Meaning | Interpretation or control |
+| --- | --- | --- |
+| Hash | One-way digest concept | Do not call it encryption. |
+| Salt | Per-secret random value | Reduces precomputed/reused digest benefit. |
+| KDF | Costed derivation | Use suitable password-specific schemes. |
+| MFA | Additional factor | Reduces reliance on password alone. |
+| Failed sign-ins | Monitoring signal | Review pattern, context and business impact. |
+
+### Tool and command reference
+
+| Tool | Reference | Purpose |
+| --- | --- | --- |
+| Identity provider | Authentication logs | Review fictional failures, lockouts and event context. |
+| Password manager | Unique credentials | Use a different strong password for each account. |
+
+### Worked example — synthetic data
+
+```text
+Synthetic log summary: 18 failed sign-ins across 12 accounts in a short window; successful sign-ins not established.
+```
+
+**Interpretation:** This is an investigation indicator, not proof of a specific actor or compromise. Check monitoring, MFA and recovery controls.
+
+**Quick self-check:** Can you explain hashing, salting, KDFs, MFA and abuse detection without confusing them?
+
+Commands are local inspection or offline analysis references. Complete practical training through the corresponding authorized TryHackMe rooms.
+
 ## Official pathway rooms
 
 The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.

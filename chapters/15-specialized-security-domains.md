@@ -2,6 +2,51 @@
 
 **Focus:** Wireless, mobile, cloud, AI and development
 
+## Visual quick sheet
+
+### AI system trust boundary
+
+```mermaid
+flowchart LR
+  N0["User<br/>Untrusted request"]
+  N1["AI assistant<br/>Deliberate analysis"]
+  N2["Policy gate<br/>Enforce permissions"]
+  N3["Tool<br/>Approved action"]
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+```
+
+### Fast reference
+
+| Concept / indicator | Meaning | Interpretation or control |
+| --- | --- | --- |
+| Wireless | Authentication / encryption | Protect network access and isolate clients. |
+| Mobile | Local storage / network trust | Review sensitive data and server-side enforcement. |
+| Cloud | Shared responsibility | Identify customer vs provider control ownership. |
+| AI | Trust and agency | Restrict permissions, protect data and apply approval. |
+| DevSecOps | Secure development | Dependency, configuration and secret checks. |
+
+### Tool and command reference
+
+| Tool | Reference | Purpose |
+| --- | --- | --- |
+| Code repository | `git diff` | Review your own proposed changes before sharing. |
+| OWASP | AI / LLM security resources | Study AI-specific risk categories. |
+| Cloud provider docs | Shared responsibility | Check control ownership for the selected service. |
+
+### Worked example — synthetic data
+
+```text
+A fictional AI assistant may suggest a configuration change, but a separate approval gate decides whether a privileged tool may execute it.
+```
+
+**Interpretation:** This separates advisory reasoning from authorization and execution; the policy gate is a distinct control.
+
+**Quick self-check:** Can you draw a trust boundary and identify who owns the control at each boundary?
+
+Commands are local inspection or offline analysis references. Complete practical training through the corresponding authorized TryHackMe rooms.
+
 ## Official pathway rooms
 
 The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.

@@ -2,6 +2,51 @@
 
 **Focus:** Integrated learning and time management
 
+## Visual quick sheet
+
+### Revision loop
+
+```mermaid
+flowchart LR
+  N0["Read<br/>Recall concepts"]
+  N1["Practice<br/>Assigned THM lab"]
+  N2["Reflect<br/>Original lessons"]
+  N3["Review<br/>Update readiness"]
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+```
+
+### Fast reference
+
+| Concept / indicator | Meaning | Interpretation or control |
+| --- | --- | --- |
+| Unfamiliar term | Knowledge gap | Review the appropriate official documentation. |
+| Incorrect assumption | Reasoning gap | Write corrected interpretation. |
+| Incomplete room | Practice gap | Complete the official room independently. |
+| Finding draft | Reporting gap | Check evidence, impact and remediation. |
+| Exam planning | Resource rules | Verify permitted notes; avoid shared exam material. |
+
+### Tool and command reference
+
+| Tool | Reference | Purpose |
+| --- | --- | --- |
+| Study tracker | Reviewed / completed checkboxes | Track knowledge review separately from completed rooms. |
+| Local notes | `git status` | Review which study changes are uncommitted. |
+| Report template | Retest criteria | Review if your remediation is testable. |
+
+### Worked example — synthetic data
+
+```text
+Study log: AD trust concepts — confidence 2/5; web HTTP status codes — confidence 4/5; reporting evidence — confidence 3/5.
+```
+
+**Interpretation:** Prioritize the lowest-confidence topic, then independently practice and update the confidence rating.
+
+**Quick self-check:** Can you identify your weakest module and a concrete next revision step?
+
+Commands are local inspection or offline analysis references. Complete practical training through the corresponding authorized TryHackMe rooms.
+
 ## Official pathway rooms
 
 The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.
