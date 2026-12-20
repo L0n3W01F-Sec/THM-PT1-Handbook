@@ -1,5 +1,7 @@
 # Tool reference
 
+For executable examples with expected output and troubleshooting, see the [54-entry command workbench](command-workbench.md).
+
 Examples use your own machine, local sample files or existing authorized packet captures. Follow official lab material for training exercises.
 
 ## Glossary

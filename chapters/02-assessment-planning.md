@@ -48,6 +48,15 @@ Scope: demo-app.example, staging only; production excluded. A staging link unexp
 
 Commands are local inspection or offline analysis references. Complete practical training through the corresponding authorized TryHackMe rooms.
 
+## Practical command workbench
+
+- [**Linux: Print your current directory.**](../reference/command-workbench.md#linux-pwd) — `pwd`. Expected: A local filesystem path.
+- [**Linux: Hash the included notes file for integrity comparison.**](../reference/command-workbench.md#linux-digest) — `sha256sum notes.txt`. Expected: SHA-256 digest followed by filename.
+- [**Git: Review the current cloned repository state.**](../reference/command-workbench.md#git-status) — `git status`. Expected: Branch and tracked/untracked changes.
+- [**Git: Summarize currently modified tracked files in your own clone.**](../reference/command-workbench.md#git-diff) — `git diff --stat`. Expected: File paths and change counts.
+
+Use the [command workbench](../reference/command-workbench.md) for setup and troubleshooting and [study suggestions](../reference/study-suggestions.md) for revision priorities.
+
 ## Official pathway rooms
 
 The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.

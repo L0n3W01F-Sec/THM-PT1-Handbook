@@ -45,6 +45,17 @@ Two fictional responses have status 200. Response A includes Cache-Control: no-s
 
 Commands are local inspection or offline analysis references. Complete practical training through the corresponding authorized TryHackMe rooms.
 
+## Practical command workbench
+
+- [**Python: Serve the included harmless demo directory on loopback only.**](../reference/command-workbench.md#demo-server) — `python3 -m http.server 8000 --bind 127.0.0.1 --directory demo`. Expected: Serving HTTP on 127.0.0.1 port 8000.
+- [**curl: Check installed HTTP client features.**](../reference/command-workbench.md#curl-version) — `curl --version`. Expected: Version and supported protocols.
+- [**curl: Retrieve headers from your own local demo file.**](../reference/command-workbench.md#curl-headers) — `curl -I http://127.0.0.1:8000/hello.txt`. Expected: HTTP 200 and response headers when demo is active.
+- [**curl: Display response headers and body of the local sample file.**](../reference/command-workbench.md#curl-response) — `curl -i http://127.0.0.1:8000/hello.txt`. Expected: HTTP status and Hello, PT1 learner!
+- [**curl (Bash): Print only the HTTP status code for the local file.**](../reference/command-workbench.md#curl-status) — `curl -sS -o /dev/null -w '%{http_code}\n' http://127.0.0.1:8000/hello.txt`. Expected: 200 when the demo is running and the file exists.
+- [**PowerShell: Read headers using the Windows curl executable.**](../reference/command-workbench.md#curl-win-headers) — `curl.exe -I http://127.0.0.1:8000/hello.txt`. Expected: HTTP status and headers.
+
+Use the [command workbench](../reference/command-workbench.md) for setup and troubleshooting and [study suggestions](../reference/study-suggestions.md) for revision priorities.
+
 ## Official pathway rooms
 
 The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.

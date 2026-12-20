@@ -47,6 +47,14 @@ A fictional AI assistant may suggest a configuration change, but a separate appr
 
 Commands are local inspection or offline analysis references. Complete practical training through the corresponding authorized TryHackMe rooms.
 
+## Practical command workbench
+
+- [**TShark: Inspect DNS messages within an existing authorized packet capture.**](../reference/command-workbench.md#tshark-dns) — `tshark -r sample.pcapng -Y 'dns'`. Expected: DNS packets matching the filter.
+- [**TShark: Read decoded successful HTTP responses from an existing capture.**](../reference/command-workbench.md#tshark-http) — `tshark -r sample.pcapng -Y 'http.response.code == 200'`. Expected: Packets matching the response-code filter.
+- [**Git: Summarize currently modified tracked files in your own clone.**](../reference/command-workbench.md#git-diff) — `git diff --stat`. Expected: File paths and change counts.
+
+Use the [command workbench](../reference/command-workbench.md) for setup and troubleshooting and [study suggestions](../reference/study-suggestions.md) for revision priorities.
+
 ## Official pathway rooms
 
 The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.

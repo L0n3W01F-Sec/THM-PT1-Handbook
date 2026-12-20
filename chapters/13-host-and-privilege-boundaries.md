@@ -49,6 +49,23 @@ Local sample file: -rw-r-----  owner=student  group=reviewers  notes.txt
 
 Commands are local inspection or offline analysis references. Complete practical training through the corresponding authorized TryHackMe rooms.
 
+## Practical command workbench
+
+- [**Linux: List local files and permissions with readable sizes.**](../reference/command-workbench.md#linux-ls) — `ls -lah`. Expected: File modes, ownership, dates and sizes.
+- [**Linux: Display the identity and groups of your current local account.**](../reference/command-workbench.md#linux-id) — `id`. Expected: UID, GID and supplementary groups.
+- [**Linux: Identify your own Linux distribution.**](../reference/command-workbench.md#linux-os) — `cat /etc/os-release`. Expected: NAME and VERSION fields.
+- [**Linux: Read your own kernel release.**](../reference/command-workbench.md#linux-kernel) — `uname -r`. Expected: Kernel release string.
+- [**Linux: Inspect metadata of the included fictional notes file.**](../reference/command-workbench.md#linux-stat) — `stat notes.txt`. Expected: Size, ownership, mode and modified time.
+- [**Linux: Show local listening TCP sockets.**](../reference/command-workbench.md#linux-listen) — `ss -ltn`. Expected: Listening addresses and ports.
+- [**PowerShell: Display current PowerShell directory.**](../reference/command-workbench.md#windows-loc) — `Get-Location`. Expected: Path value.
+- [**PowerShell: Display your current identity on your own Windows computer.**](../reference/command-workbench.md#windows-identity) — `whoami`. Expected: Computer or domain prefix and account name.
+- [**PowerShell: Review local TCP listeners.**](../reference/command-workbench.md#windows-listen) — `Get-NetTCPConnection -State Listen \| Select-Object LocalAddress,LocalPort`. Expected: Address and numeric port columns.
+- [**PowerShell: Review owner and permissions of the included local notes file.**](../reference/command-workbench.md#windows-acl) — `Get-Acl .\notes.txt \| Format-List Owner,AccessToString`. Expected: Owner and access rules.
+- [**PowerShell: Review a small sample of local service status information.**](../reference/command-workbench.md#windows-services) — `Get-Service \| Select-Object -First 10 Name,Status`. Expected: Name and Running/Stopped columns.
+- [**PowerShell: View a few local system events on your own Windows system.**](../reference/command-workbench.md#windows-systemlog) — `Get-WinEvent -LogName System -MaxEvents 5 \| Select-Object TimeCreated,Id,LevelDisplayName`. Expected: Timestamps, event IDs and levels.
+
+Use the [command workbench](../reference/command-workbench.md) for setup and troubleshooting and [study suggestions](../reference/study-suggestions.md) for revision priorities.
+
 ## Official pathway rooms
 
 The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.

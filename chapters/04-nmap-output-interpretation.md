@@ -46,6 +46,20 @@ Synthetic output:
 
 Commands are local inspection or offline analysis references. Complete practical training through the corresponding authorized TryHackMe rooms.
 
+## Practical command workbench
+
+- [**Linux: Show local interface names and addresses in short format.**](../reference/command-workbench.md#linux-interfaces) — `ip -br addr`. Expected: Interface state and configured IP addresses.
+- [**Linux: Show local listening TCP sockets.**](../reference/command-workbench.md#linux-listen) — `ss -ltn`. Expected: Listening addresses and ports.
+- [**Linux: Show local UDP sockets bound for listening.**](../reference/command-workbench.md#linux-udp) — `ss -lun`. Expected: Local UDP addresses and ports.
+- [**Nmap: Check the installed Nmap release.**](../reference/command-workbench.md#nmap-version) — `nmap --version`. Expected: Version, platform and build information.
+- [**Nmap: Verify a single known listener on your own running loopback demo.**](../reference/command-workbench.md#nmap-loopback) — `nmap -sT -p 8000 127.0.0.1`. Expected: 8000/tcp open if the demo is running; otherwise closed.
+- [**Nmap: Read installed command-line reference.**](../reference/command-workbench.md#nmap-help) — `nmap --help`. Expected: Option summaries.
+- [**PowerShell: Review your own configured interface addresses.**](../reference/command-workbench.md#windows-inet) — `Get-NetIPAddress \| Select-Object InterfaceAlias,IPAddress,PrefixLength`. Expected: Interface alias, IP address and prefix length.
+- [**PowerShell: Review local TCP listeners.**](../reference/command-workbench.md#windows-listen) — `Get-NetTCPConnection -State Listen \| Select-Object LocalAddress,LocalPort`. Expected: Address and numeric port columns.
+- [**Wireshark display filter: Display port 8000 traffic within your existing local demo capture.**](../reference/command-workbench.md#wireshark-port) — `tcp.port == 8000`. Expected: TCP packets involving that port.
+
+Use the [command workbench](../reference/command-workbench.md) for setup and troubleshooting and [study suggestions](../reference/study-suggestions.md) for revision priorities.
+
 ## Official pathway rooms
 
 The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.

@@ -10,6 +10,12 @@ Independent, offline-first reference for the 2026 TryHackMe Junior Penetration T
 
 Every chapter opens with its own diagram, fast-reference table, tool notes and worked example using fictional data. Open the offline handbook and select **Quick sheet view** to focus on revision rather than long-form theory. Use the official room for assigned practical exercises.
 
+## Practical command workbench
+
+- [54 copy-ready local command and filter references](reference/command-workbench.md) — syntax, expected output, and troubleshooting.
+- [Runnable fictional sample files and local demo](examples/).
+- [Study priorities and troubleshooting suggestions](reference/study-suggestions.md).
+
 ## Start here
 
 - Download [index.html](index.html) and open it in your browser, or download the repository ZIP. The handbook works offline.

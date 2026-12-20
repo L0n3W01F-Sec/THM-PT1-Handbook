@@ -1,0 +1,3 @@
+Fictional PT1 evidence note.
+Asset alias: demo-local
+Observation: sample created for study.

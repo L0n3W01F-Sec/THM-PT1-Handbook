@@ -1,0 +1,19 @@
+{
+  "findings": [
+    {
+      "id": "F-01",
+      "severity": "High",
+      "title": "Fictional object authorization issue"
+    },
+    {
+      "id": "F-02",
+      "severity": "Low",
+      "title": "Fictional configuration observation"
+    },
+    {
+      "id": "F-03",
+      "severity": "High",
+      "title": "Fictional identity control issue"
+    }
+  ]
+}

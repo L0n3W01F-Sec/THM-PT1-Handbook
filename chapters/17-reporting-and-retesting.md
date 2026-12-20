@@ -48,6 +48,26 @@ Title: Missing object-level access control. Evidence: fictional user accessed an
 
 Commands are local inspection or offline analysis references. Complete practical training through the corresponding authorized TryHackMe rooms.
 
+## Practical command workbench
+
+- [**Linux: Inspect metadata of the included fictional notes file.**](../reference/command-workbench.md#linux-stat) — `stat notes.txt`. Expected: Size, ownership, mode and modified time.
+- [**Linux: Hash the included notes file for integrity comparison.**](../reference/command-workbench.md#linux-digest) — `sha256sum notes.txt`. Expected: SHA-256 digest followed by filename.
+- [**Linux: Find matching lines in the included fictional log.**](../reference/command-workbench.md#grep-log) — `grep -in 'error' sample.log`. Expected: The line containing ERROR and its line number.
+- [**Linux: Count the fictional failed-login lines.**](../reference/command-workbench.md#grep-count) — `grep -ic 'failed' sample.log`. Expected: 2
+- [**Linux: Summarize repeated severity labels in a local sample.**](../reference/command-workbench.md#sort-count) — `sort sample.txt \| uniq -c`. Expected: 2 High, 1 Low, 1 Medium; order by label.
+- [**jq: Count entries in the fictional JSON findings array.**](../reference/command-workbench.md#jq-count) — `jq '.findings \| length' sample.json`. Expected: 3
+- [**Python: Summarize the included fictional finding records by severity.**](../reference/command-workbench.md#python-summary) — `python3 -c "import json,collections; print(collections.Counter(x['severity'] for x in json.load(open('sample.json'))['findings']))"`. Expected: Counter({'High': 2, 'Low': 1})
+- [**PowerShell: Compute integrity digest of the included sample notes.**](../reference/command-workbench.md#windows-hash) — `Get-FileHash .\notes.txt -Algorithm SHA256`. Expected: Algorithm, hash and path.
+- [**PowerShell: Analyze included fictional failed authentication lines.**](../reference/command-workbench.md#windows-log) — `Select-String -Path .\sample.log -Pattern 'FAILED'`. Expected: Two matching records.
+- [**PowerShell: View a few local system events on your own Windows system.**](../reference/command-workbench.md#windows-systemlog) — `Get-WinEvent -LogName System -MaxEvents 5 \| Select-Object TimeCreated,Id,LevelDisplayName`. Expected: Timestamps, event IDs and levels.
+- [**Git: Review the current cloned repository state.**](../reference/command-workbench.md#git-status) — `git status`. Expected: Branch and tracked/untracked changes.
+- [**Git: Summarize currently modified tracked files in your own clone.**](../reference/command-workbench.md#git-diff) — `git diff --stat`. Expected: File paths and change counts.
+- [**Git: Review the latest five commits of your own clone.**](../reference/command-workbench.md#git-history) — `git log --oneline -5`. Expected: Commit IDs and messages.
+- [**Git: Read your own uncommitted tracked changes.**](../reference/command-workbench.md#git-review) — `git diff`. Expected: Context and changed lines.
+- [**OpenSSL: Calculate the SHA-256 digest of the included local file.**](../reference/command-workbench.md#openssl-local-hash) — `openssl dgst -sha256 notes.txt`. Expected: SHA2-256 or SHA256 digest output.
+
+Use the [command workbench](../reference/command-workbench.md) for setup and troubleshooting and [study suggestions](../reference/study-suggestions.md) for revision priorities.
+
 ## Official pathway rooms
 
 The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.

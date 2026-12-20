@@ -48,6 +48,17 @@ Output: Counter({'High': 2, 'Low': 1})
 
 Commands are local inspection or offline analysis references. Complete practical training through the corresponding authorized TryHackMe rooms.
 
+## Practical command workbench
+
+- [**Linux: Summarize repeated severity labels in a local sample.**](../reference/command-workbench.md#sort-count) — `sort sample.txt \| uniq -c`. Expected: 2 High, 1 Low, 1 Medium; order by label.
+- [**Python: Validate and pretty-print included fictional JSON.**](../reference/command-workbench.md#python-json) — `python3 -m json.tool sample.json`. Expected: A formatted findings object.
+- [**PowerShell: Pretty-print the same local JSON on Windows.**](../reference/command-workbench.md#python-win-json) — `py -m json.tool sample.json`. Expected: Formatted findings object.
+- [**jq: Count entries in the fictional JSON findings array.**](../reference/command-workbench.md#jq-count) — `jq '.findings \| length' sample.json`. Expected: 3
+- [**Python: Summarize the included fictional finding records by severity.**](../reference/command-workbench.md#python-summary) — `python3 -c "import json,collections; print(collections.Counter(x['severity'] for x in json.load(open('sample.json'))['findings']))"`. Expected: Counter({'High': 2, 'Low': 1})
+- [**SQLite: Run a harmless literal query in a temporary in-memory database.**](../reference/command-workbench.md#sqlite-local) — `sqlite3 :memory: "SELECT 'PT1 demo' AS message, 42 AS value;"`. Expected: PT1 demo|42
+
+Use the [command workbench](../reference/command-workbench.md) for setup and troubleshooting and [study suggestions](../reference/study-suggestions.md) for revision priorities.
+
 ## Official pathway rooms
 
 The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.
