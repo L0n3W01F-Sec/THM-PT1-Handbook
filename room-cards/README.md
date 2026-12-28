@@ -121,7 +121,7 @@ Challenge selection and study format informed by [Jr Penetration Tester Writeups
 - [Active Directory Basics](14-01.md)
 - [Intro to AD Authentication](14-02.md)
 - [Intro to AD Breaching](14-03.md)
-- [AD: Basic Enumeration](14-04.md)
+- [AD: Basic Enumeration](14-04.md) · detailed Tasks 1–6 cheat sheet · 30 command entries
 - [AD: Authenticated Enumeration](14-05.md)
 - [Intro to Credential Harvesting](14-06.md)
 - [Intro to AD Lateral Movement](14-07.md)

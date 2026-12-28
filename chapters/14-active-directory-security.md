@@ -64,7 +64,7 @@ The room names below follow the [official learning path](https://tryhackme.com/p
 - **Active Directory Basics** — Explain domains, forests, organizational units and directory objects.
 - **Intro to AD Authentication** — Distinguish Kerberos, NTLM and LDAP and their purposes.
 - **Intro to AD Breaching** — Understand initial access risk and preventive identity controls conceptually.
-- **AD: Basic Enumeration** — Recognize directory object types and legitimate directory access boundaries.
+- **[AD: Basic Enumeration](../room-cards/14-04.md)** — Detailed room cheat sheet (Tasks 1–6), command references, port chart, output interpretation, troubleshooting and review questions.
 - **AD: Authenticated Enumeration** — Understand permissions and role-based visibility in directory data.
 - **Intro to Credential Harvesting** — Explain why credential exposure matters and controls that reduce it.
 - **Intro to AD Lateral Movement** — Explain trust relationships, segmentation and identity protections conceptually.

@@ -2,6 +2,8 @@
 
 [**Browse 98 room revision cards and 15 offline exercises**](room-cards/README.md)
 
+**Detailed room cheat sheets:** [AD: Basic Enumeration (Tasks 1–6, 30 command entries)](room-cards/14-04.md). Also included inside the downloadable offline handbook.
+
 Independent, offline-first reference for the 2026 TryHackMe Junior Penetration Tester pathway: original concepts, local tool references, interpretation examples, revision questions and reporting templates.
 
 **Unofficial study project — not affiliated with TryHackMe.** No exam answers, flags or confidential data. Confirm current exam rules before consulting notes during an exam.
