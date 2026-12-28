@@ -1,12 +1,12 @@
-# Room revision cards
+# Room cheat sheets
 
-[Handbook](../README.md) · **98 rooms** · **15 offline exercises**
+[Handbook](../README.md) · **98 rooms**
 
-Choose a room and answer its question before opening the explanation. Exercises use invented data and Python 3.8+ in a Python console. They are independent revision prompts, not personal lab records or challenge solutions. The capstone exercise is grouped with Payload Generation.
+Choose a room by pathway module. The detailed AD guide includes commands, syntax, expected output and troubleshooting. Other rooms currently contain brief topic notes; room-specific commands will be added as original course notes or personal lab records become available.
 
 ## Credit
 
-Challenge selection and study format informed by [Jr Penetration Tester Writeups](https://github.com/Valikahn/TryHackMe-Jr-Penetration-Tester) © 2026 V4L1K4HN, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Reorganized by handbook room, with original questions, diagrams and synthetic exercises. No endorsement implied. Third-party materials remain separate.
+Challenge selection and study format informed by [Jr Penetration Tester Writeups](https://github.com/Valikahn/TryHackMe-Jr-Penetration-Tester) © 2026 V4L1K4HN, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Reorganized by handbook room, with original study notes and synthetic exercises (now in a separate optional practice reference). No endorsement implied. Third-party materials remain separate.
 
 
 ## Module 01
@@ -60,7 +60,7 @@ Challenge selection and study format informed by [Jr Penetration Tester Writeups
 - [XSS Introduction](07-03.md)
 - [Intro to SSRF](07-04.md)
 - [IDOR](07-05.md)
-- [Recruit](07-06.md) · Python exercise
+- [Recruit](07-06.md)
 
 ## Module 08
 
@@ -69,7 +69,7 @@ Challenge selection and study format informed by [Jr Penetration Tester Writeups
 - [File Inclusion](08-03.md)
 - [Command Injection](08-04.md)
 - [API Pentesting](08-05.md)
-- [Support](08-06.md) · Python exercise
+- [Support](08-06.md)
 
 ## Module 09
 
@@ -94,14 +94,14 @@ Challenge selection and study format informed by [Jr Penetration Tester Writeups
 - [Hydra](11-02.md)
 - [Introduction to Wordlists](11-03.md)
 - [Password Cracking](11-04.md)
-- [Checkmate](11-05.md) · Python exercise
+- [Checkmate](11-05.md)
 
 ## Module 12
 
 - [Metasploit: The Basics](12-01.md)
 - [Metasploit: Scanning and Exploitation](12-02.md)
 - [Metasploit: Post-Exploitation](12-03.md)
-- [Metasploit: Payload Generation](12-04.md) · Python exercise
+- [Metasploit: Payload Generation](12-04.md)
 - [Exploitation and Weaponisation](12-05.md)
 - [Shells &amp; Listeners Fundamentals](12-06.md)
 - [Shell Payload Generation &amp; Delivery](12-07.md)
@@ -113,8 +113,8 @@ Challenge selection and study format informed by [Jr Penetration Tester Writeups
 - [Linux Privilege Escalation: Basics](13-03.md)
 - [Linux Privilege Escalation: Automation](13-04.md)
 - [Windows Privilege Escalation](13-05.md)
-- [Jump](13-06.md) · Python exercise
-- [Windows Jump](13-07.md) · Python exercise
+- [Jump](13-06.md)
+- [Windows Jump](13-07.md)
 
 ## Module 14
 
@@ -125,8 +125,8 @@ Challenge selection and study format informed by [Jr Penetration Tester Writeups
 - [AD: Authenticated Enumeration](14-05.md)
 - [Intro to Credential Harvesting](14-06.md)
 - [Intro to AD Lateral Movement](14-07.md)
-- [Proxy](14-08.md) · Python exercise
-- [Forward](14-09.md) · Python exercise
+- [Proxy](14-08.md)
+- [Forward](14-09.md)
 
 ## Module 15
 
@@ -153,10 +153,10 @@ Challenge selection and study format informed by [Jr Penetration Tester Writeups
 
 ## Module 18
 
-- [Domino](18-01.md) · Python exercise
-- [Silent Monitor](18-02.md) · Python exercise
-- [Dead Drop](18-03.md) · Python exercise
-- [Operation Promotion](18-04.md) · Python exercise
-- [Operation Coldstart](18-05.md) · Python exercise
-- [Net Sec Challenge](18-06.md) · Python exercise
-- [Interceptor](18-07.md) · Python exercise
+- [Domino](18-01.md)
+- [Silent Monitor](18-02.md)
+- [Dead Drop](18-03.md)
+- [Operation Promotion](18-04.md)
+- [Operation Coldstart](18-05.md)
+- [Net Sec Challenge](18-06.md)
+- [Interceptor](18-07.md)

@@ -44,7 +44,6 @@ Cache-Control: no-store
 
 **Interpretation:** The response succeeded, uses JSON, and requests that caches not store it. These headers are observations, not proof of business authorization.
 
-**Quick self-check:** Given an HTTP message, can you point to method, path, status, headers and body?
 
 Commands are local inspection or offline analysis references. Complete practical training through the corresponding authorized TryHackMe rooms.
 
@@ -64,7 +63,7 @@ Use the [command workbench](../reference/command-workbench.md) for setup and tro
 
 ## Official pathway rooms
 
-The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.
+The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original topic summaries, not room solutions.
 
 - **Walking An Application** — Identify screens, roles, requests and application trust boundaries.
 - **Content Discovery** — Understand exposed versus intended resources and inventory completeness.
@@ -90,14 +89,8 @@ Separate browser frontend, APIs, identity providers, data stores and third-party
 
 Review a synthetic response: Content-Type: application/json; Cache-Control: no-store. Explain the role of each header.
 
-## Check your understanding
-
-**Question:** Does hiding a button enforce access control?
-
-<details><summary>Answer</summary>
+## Key takeaway
 
 No. The server must make the authorization decision.
-
-</details>
 
 [Back to handbook](../README.md) · [Official pathway](https://tryhackme.com/path/outline/jrpenetrationtester)

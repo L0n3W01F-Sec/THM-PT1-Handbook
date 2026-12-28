@@ -44,7 +44,6 @@ Local interface output (fictional): inet 192.0.2.10/24; default via 192.0.2.1.
 
 **Interpretation:** The first is an illustrative local IPv4/prefix entry; the second identifies a default next hop. These documentation addresses are not an actual test target.
 
-**Quick self-check:** Can you distinguish a host address, a subnet prefix, a gateway and an application protocol?
 
 Commands are local inspection or offline analysis references. Complete practical training through the corresponding authorized TryHackMe rooms.
 
@@ -68,7 +67,7 @@ Use the [command workbench](../reference/command-workbench.md) for setup and tro
 
 ## Official pathway rooms
 
-The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.
+The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original topic summaries, not room solutions.
 
 - **Passive Reconnaissance** — Explain publicly available network context and provenance.
 - **Active Reconnaissance** — Distinguish active observations from passive research and understand authorization requirements.
@@ -93,14 +92,8 @@ A port or banner is a clue, not conclusive evidence of application identity or v
 
 Review a synthetic asset inventory and label observed facts versus assumptions.
 
-## Check your understanding
-
-**Question:** Does port 443 prove HTTPS is running?
-
-<details><summary>Answer</summary>
+## Key takeaway
 
 No. Protocols and ports are conventions, so corroborate identity.
-
-</details>
 
 [Back to handbook](../README.md) · [Official pathway](https://tryhackme.com/path/outline/jrpenetrationtester)

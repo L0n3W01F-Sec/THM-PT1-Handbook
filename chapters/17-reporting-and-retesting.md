@@ -44,7 +44,6 @@ Title: Missing object-level access control. Evidence: fictional user accessed an
 
 **Interpretation:** The report connects a verified policy violation to the control and retest criterion. Do not claim broader impact than evidence supports.
 
-**Quick self-check:** Could a remediation owner understand and verify the proposed fix without asking for missing context?
 
 Commands are local inspection or offline analysis references. Complete practical training through the corresponding authorized TryHackMe rooms.
 
@@ -70,7 +69,7 @@ Use the [command workbench](../reference/command-workbench.md) for setup and tro
 
 ## Official pathway rooms
 
-The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.
+The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original topic summaries, not room solutions.
 
 - **Threat Modeling for Pentesters** — Describe assets, trust boundaries, threat scenarios and mitigations.
 - **Planning and Scoping** — Document authorized systems, methods, limits and communications.
@@ -95,14 +94,8 @@ Record fixed, partially fixed, not fixed or not retested with supporting rationa
 
 Use the report template to write a fictional object authorization finding.
 
-## Check your understanding
-
-**Question:** When is a finding fixed?
-
-<details><summary>Answer</summary>
+## Key takeaway
 
 When agreed retest evidence demonstrates that the relevant behavior is corrected.
-
-</details>
 
 [Back to handbook](../README.md) · [Official pathway](https://tryhackme.com/path/outline/jrpenetrationtester)

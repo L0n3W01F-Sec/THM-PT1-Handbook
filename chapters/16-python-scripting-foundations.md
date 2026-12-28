@@ -44,7 +44,6 @@ Output: Counter({'High': 2, 'Low': 1})
 
 **Interpretation:** Two high and one low; aggregation is reproducible and contains no live assessment data.
 
-**Quick self-check:** Can you validate a sample, count its severities and explain the result?
 
 Commands are local inspection or offline analysis references. Complete practical training through the corresponding authorized TryHackMe rooms.
 
@@ -61,7 +60,7 @@ Use the [command workbench](../reference/command-workbench.md) for setup and tro
 
 ## Official pathway rooms
 
-The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.
+The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original topic summaries, not room solutions.
 
 - **Python: Simple Demo** — Read and run a small local educational script.
 - **Python: Core Concepts** — Understand variables, data structures, conditionals and loops.
@@ -86,14 +85,8 @@ Transform fictional finding records into summaries with no embedded secrets.
 
 Count severity labels in a fictional findings list and check the total.
 
-## Check your understanding
-
-**Question:** Why separate parsing from reporting?
-
-<details><summary>Answer</summary>
+## Key takeaway
 
 It improves testability, reuse and validation.
-
-</details>
 
 [Back to handbook](../README.md) · [Official pathway](https://tryhackme.com/path/outline/jrpenetrationtester)

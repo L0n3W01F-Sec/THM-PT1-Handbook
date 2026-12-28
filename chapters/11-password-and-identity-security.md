@@ -42,7 +42,6 @@ Synthetic log summary: 18 failed sign-ins across 12 accounts in a short window; 
 
 **Interpretation:** This is an investigation indicator, not proof of a specific actor or compromise. Check monitoring, MFA and recovery controls.
 
-**Quick self-check:** Can you explain hashing, salting, KDFs, MFA and abuse detection without confusing them?
 
 Commands are local inspection or offline analysis references. Complete practical training through the corresponding authorized TryHackMe rooms.
 
@@ -58,7 +57,7 @@ Use the [command workbench](../reference/command-workbench.md) for setup and tro
 
 ## Official pathway rooms
 
-The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.
+The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original topic summaries, not room solutions.
 
 - **Phishing Basics** — Recognize social engineering indicators and reporting procedures.
 - **Hydra** — Understand online credential-guessing risk, scope and authentication defenses.
@@ -84,14 +83,8 @@ Apply MFA, rate limits, secure recovery, monitoring and safe secret storage.
 
 Review a fictional log summary showing failed sign-ins across multiple accounts. Explain why the pattern deserves investigation.
 
-## Check your understanding
-
-**Question:** Why is a fast general-purpose hash inappropriate on its own for password storage?
-
-<details><summary>Answer</summary>
+## Key takeaway
 
 It permits inexpensive candidate comparison; a salted password KDF increases comparison cost.
-
-</details>
 
 [Back to handbook](../README.md) · [Official pathway](https://tryhackme.com/path/outline/jrpenetrationtester)

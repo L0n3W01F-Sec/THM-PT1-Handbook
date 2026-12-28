@@ -42,7 +42,6 @@ Synthetic output:
 
 **Interpretation:** Only the first two are observed as open from this viewpoint. The service names are hints; 3389 remains uncertain.
 
-**Quick self-check:** Can you explain every state without treating an open port as a vulnerability?
 
 Commands are local inspection or offline analysis references. Complete practical training through the corresponding authorized TryHackMe rooms.
 
@@ -62,7 +61,7 @@ Use the [command workbench](../reference/command-workbench.md) for setup and tro
 
 ## Official pathway rooms
 
-The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.
+The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original topic summaries, not room solutions.
 
 - **Nmap Live Host Discovery** — Interpret host availability and distinguish non-response from confirmed absence.
 - **Nmap Basic Port Scans** — Interpret conventional port states and service labels.
@@ -87,14 +86,8 @@ Human-readable data supports review; structured formats support inventory compar
 
 Synthetic results: 22/tcp open ssh; 443/tcp open https; 3389/tcp filtered. The first two are observed listeners; the third is inconclusive.
 
-## Check your understanding
-
-**Question:** Why is filtered not proof of a secure host?
-
-<details><summary>Answer</summary>
+## Key takeaway
 
 It only describes visibility from the observation point.
-
-</details>
 
 [Back to handbook](../README.md) · [Official pathway](https://tryhackme.com/path/outline/jrpenetrationtester)

@@ -1,10 +1,10 @@
 # THM PT1 Handbook
 
-[**Browse 98 room revision cards and 15 offline exercises**](room-cards/README.md)
+[**Browse 98 room cheat sheets and topic notes**](room-cards/README.md)
 
 **Detailed room cheat sheets:** [AD: Basic Enumeration (Tasks 1–6, 30 command entries)](room-cards/14-04.md). Also included inside the downloadable offline handbook.
 
-Independent, offline-first reference for the 2026 TryHackMe Junior Penetration Tester pathway: original concepts, local tool references, interpretation examples, revision questions and reporting templates.
+Independent, offline-first reference for the 2026 TryHackMe Junior Penetration Tester pathway: original concepts, local tool references, interpretation examples and reporting templates.
 
 **Unofficial study project — not affiliated with TryHackMe.** No exam answers, flags or confidential data. Confirm current exam rules before consulting notes during an exam.
 
@@ -18,6 +18,7 @@ Every chapter opens with its own diagram, fast-reference table, tool notes and w
 
 - [54 copy-ready local command and filter references](reference/command-workbench.md) — syntax, expected output, and troubleshooting.
 - [Runnable fictional sample files and local demo](examples/).
+- [Optional Python practice](reference/optional-practice.md) — separate fictional examples, not room commands.
 - [Study priorities and troubleshooting suggestions](reference/study-suggestions.md).
 
 ## Start here
@@ -25,7 +26,7 @@ Every chapter opens with its own diagram, fast-reference table, tool notes and w
 - Download [index.html](index.html) and open it in your browser, or download the repository ZIP. The handbook works offline.
 - Search by concept, official room, chapter or tool. Filter topics and track chapter review and individual room completion independently.
 - Use Print / Save as PDF to create a printable copy.
-- [Tool reference](reference/tools.md) · [Ports](reference/ports.md) · [Revision questions](reference/revision.md)
+- [Tool reference](reference/tools.md) · [Ports](reference/ports.md) · [Key takeaways](reference/revision.md)
 - [Finding template](templates/finding.md) · [Study log](templates/study-log.md)
 
 ## Recommended PT1 pathway

@@ -45,7 +45,6 @@ Fictional graph: User A → MemberOf → Reviewers → ReadPermission → Docume
 
 **Interpretation:** The shown relationship indicates read entitlement, not write permission or administrative access.
 
-**Quick self-check:** Can you distinguish authentication protocols, directory queries and ACL decisions?
 
 Commands are local inspection or offline analysis references. Complete practical training through the corresponding authorized TryHackMe rooms.
 
@@ -59,7 +58,7 @@ Use the [command workbench](../reference/command-workbench.md) for setup and tro
 
 ## Official pathway rooms
 
-The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.
+The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original topic summaries, not room solutions.
 
 - **Active Directory Basics** — Explain domains, forests, organizational units and directory objects.
 - **Intro to AD Authentication** — Distinguish Kerberos, NTLM and LDAP and their purposes.
@@ -92,14 +91,8 @@ Protect privileged identities, review delegation and permissions, use managed se
 
 Interpret the fictional graph User → MemberOf → Group → ReadPermission → Document. It does not establish write access.
 
-## Check your understanding
-
-**Question:** What is the difference between an SPN and a service account?
-
-<details><summary>Answer</summary>
+## Key takeaway
 
 An SPN identifies a service instance; a service account is a principal under which a service can operate.
-
-</details>
 
 [Back to handbook](../README.md) · [Official pathway](https://tryhackme.com/path/outline/jrpenetrationtester)

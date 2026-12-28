@@ -45,7 +45,6 @@ Local sample file: -rw-r-----  owner=student  group=reviewers  notes.txt
 
 **Interpretation:** Owner may read/write, reviewers may read, and other users have no access.
 
-**Quick self-check:** Can you explain ownership and effective access rather than merely recognizing a permission string?
 
 Commands are local inspection or offline analysis references. Complete practical training through the corresponding authorized TryHackMe rooms.
 
@@ -68,7 +67,7 @@ Use the [command workbench](../reference/command-workbench.md) for setup and tro
 
 ## Official pathway rooms
 
-The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.
+The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original topic summaries, not room solutions.
 
 - **Host-Server Configuration Reviews** — Assess configuration ownership, permissions and secure defaults.
 - **Linux Privilege Escalation: Enumeration** — Understand Linux identities, permissions and local configuration evidence.
@@ -96,14 +95,8 @@ Patch hosts, review ACLs, restrict administrative access, isolate service accoun
 
 Interpret -rw-r-----: owner read/write, group read, other users no access.
 
-## Check your understanding
-
-**Question:** Does membership in an administrator group always mean a process is elevated?
-
-<details><summary>Answer</summary>
+## Key takeaway
 
 No. The current token and OS controls determine effective access.
-
-</details>
 
 [Back to handbook](../README.md) · [Official pathway](https://tryhackme.com/path/outline/jrpenetrationtester)

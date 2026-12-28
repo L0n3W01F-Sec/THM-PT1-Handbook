@@ -43,7 +43,6 @@ A fictional AI assistant may suggest a configuration change, but a separate appr
 
 **Interpretation:** This separates advisory reasoning from authorization and execution; the policy gate is a distinct control.
 
-**Quick self-check:** Can you draw a trust boundary and identify who owns the control at each boundary?
 
 Commands are local inspection or offline analysis references. Complete practical training through the corresponding authorized TryHackMe rooms.
 
@@ -57,7 +56,7 @@ Use the [command workbench](../reference/command-workbench.md) for setup and tro
 
 ## Official pathway rooms
 
-The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.
+The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original topic summaries, not room solutions.
 
 - **Wireless Security** — Review authentication, encryption and network isolation.
 - **Mobile Application Security** — Understand app permissions, local data and server-side security.
@@ -84,14 +83,8 @@ Integrate dependency checks, secret detection, secure code review and configurat
 
 Draw a fictional AI assistant trust boundary with human approval for sensitive operations.
 
-## Check your understanding
-
-**Question:** Does provider certification establish security of customer configurations?
-
-<details><summary>Answer</summary>
+## Key takeaway
 
 No. Customer-controlled identity and configuration remain separate responsibilities.
-
-</details>
 
 [Back to handbook](../README.md) · [Official pathway](https://tryhackme.com/path/outline/jrpenetrationtester)

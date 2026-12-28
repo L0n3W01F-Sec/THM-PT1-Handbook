@@ -44,7 +44,6 @@ Scope: demo-app.example, staging only; production excluded. A staging link unexp
 
 **Interpretation:** Production remains out of scope. Record the dependency and seek authorization before interacting with it.
 
-**Quick self-check:** Can you write scope, evidence, severity rationale, remediation and retest status without including private data?
 
 Commands are local inspection or offline analysis references. Complete practical training through the corresponding authorized TryHackMe rooms.
 
@@ -59,7 +58,7 @@ Use the [command workbench](../reference/command-workbench.md) for setup and tro
 
 ## Official pathway rooms
 
-The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.
+The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original topic summaries, not room solutions.
 
 - **Guided Pentest: Web** — Explain the structure and expected evidence of an authorized web assessment.
 - **Guided Pentest: Infrastructure** — Distinguish infrastructure assets, services, scan evidence and risk.
@@ -82,14 +81,8 @@ Plan, gather context, evaluate findings, document impact, recommend controls and
 
 Draft an engagement scope for a fictional service, including one explicit exclusion.
 
-## Check your understanding
-
-**Question:** What if a production dependency is unexpectedly discovered?
-
-<details><summary>Answer</summary>
+## Key takeaway
 
 Stop testing that dependency and request explicit approval.
-
-</details>
 
 [Back to handbook](../README.md) · [Official pathway](https://tryhackme.com/path/outline/jrpenetrationtester)

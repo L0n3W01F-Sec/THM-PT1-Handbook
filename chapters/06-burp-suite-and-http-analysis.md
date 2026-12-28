@@ -41,7 +41,6 @@ Two fictional responses have status 200. Response A includes Cache-Control: no-s
 
 **Interpretation:** Record the header difference. It is a potential cache-policy concern only if sensitive content and actual caching behavior support it.
 
-**Quick self-check:** Can you identify a request-response pair, redact cookies and write a precise observation?
 
 Commands are local inspection or offline analysis references. Complete practical training through the corresponding authorized TryHackMe rooms.
 
@@ -58,7 +57,7 @@ Use the [command workbench](../reference/command-workbench.md) for setup and tro
 
 ## Official pathway rooms
 
-The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.
+The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original topic summaries, not room solutions.
 
 - **Burp Suite: The Basics** — Understand proxy setup concepts, history and safe project handling.
 - **Burp Suite: Repeater** — Explain individual request inspection and response comparison in an approved lab.
@@ -84,14 +83,8 @@ Keep personal credentials and session tokens out of shared evidence.
 
 Compare fictional response headers with and without Cache-Control: no-store and explain the difference.
 
-## Check your understanding
-
-**Question:** Does a response-length difference alone prove a vulnerability?
-
-<details><summary>Answer</summary>
+## Key takeaway
 
 No. Dynamic content, caching, and errors may all change response size.
-
-</details>
 
 [Back to handbook](../README.md) · [Official pathway](https://tryhackme.com/path/outline/jrpenetrationtester)

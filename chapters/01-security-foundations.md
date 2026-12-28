@@ -37,7 +37,6 @@ Scenario: A fictional public document contains restricted pricing. The asset own
 
 **Interpretation:** Primary impact: confidentiality. Evidence is the intended visibility versus actual visibility, not a severity guess.
 
-**Quick self-check:** Can you name the affected CIA property, the asset, the weakness and a preventive control?
 
 Commands are local inspection or offline analysis references. Complete practical training through the corresponding authorized TryHackMe rooms.
 
@@ -51,7 +50,7 @@ Use the [command workbench](../reference/command-workbench.md) for setup and tro
 
 ## Official pathway rooms
 
-The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.
+The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original topic summaries, not room solutions.
 
 - **Offensive Security Intro** — Distinguish authorized security assessment from unauthorized activity and understand scope.
 - **Defensive Security Intro** — Describe prevention, detection, response and the defensive value of testing.
@@ -72,14 +71,8 @@ Vulnerability assessments identify weaknesses; penetration tests evaluate their 
 
 A fictional organization reports a public document link. Establish expected visibility and data sensitivity before assigning a severity.
 
-## Check your understanding
-
-**Question:** Does a vulnerability automatically imply high risk?
-
-<details><summary>Answer</summary>
+## Key takeaway
 
 No. Exposure, likelihood, business impact and existing controls matter.
-
-</details>
 
 [Back to handbook](../README.md) · [Official pathway](https://tryhackme.com/path/outline/jrpenetrationtester)

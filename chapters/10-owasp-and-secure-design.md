@@ -39,7 +39,6 @@ A demo API trusts a UI role selector but lacks server-side entitlement checks.
 
 **Interpretation:** Identify access control as the weakness and propose server-side authorization, then document verification criteria.
 
-**Quick self-check:** Can you distinguish a category, observable issue and preventive control?
 
 Commands are local inspection or offline analysis references. Complete practical training through the corresponding authorized TryHackMe rooms.
 
@@ -51,7 +50,7 @@ Use the [command workbench](../reference/command-workbench.md) for setup and tro
 
 ## Official pathway rooms
 
-The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.
+The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original topic summaries, not room solutions.
 
 - **OWASP Top 10 2025: IAAA Failures** — Connect identity, authentication, authorization and accountability to access risk.
 - **OWASP Top 10 2025: Application Design Flaws** — Explain threat modeling, secure defaults and trust boundary design.
@@ -75,14 +74,8 @@ Review dependency provenance, updates, logging and response processes; consult o
 
 Map a fictional access control failure to a relevant OWASP category and write a preventive control.
 
-## Check your understanding
-
-**Question:** Does passing an OWASP checklist prove security?
-
-<details><summary>Answer</summary>
+## Key takeaway
 
 No. Checklists improve coverage but cannot establish absence of every weakness.
-
-</details>
 
 [Back to handbook](../README.md) · [Official pathway](https://tryhackme.com/path/outline/jrpenetrationtester)

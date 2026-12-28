@@ -43,7 +43,6 @@ Study log: AD trust concepts — confidence 2/5; web HTTP status codes — confi
 
 **Interpretation:** Prioritize the lowest-confidence topic, then independently practice and update the confidence rating.
 
-**Quick self-check:** Can you identify your weakest module and a concrete next revision step?
 
 Commands are local inspection or offline analysis references. Complete practical training through the corresponding authorized TryHackMe rooms.
 
@@ -57,7 +56,7 @@ Use the [command workbench](../reference/command-workbench.md) for setup and tro
 
 ## Official pathway rooms
 
-The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original revision prompts, not room solutions.
+The room names below follow the [official learning path](https://tryhackme.com/path/outline/jrpenetrationtester); the focus notes are original topic summaries, not room solutions.
 
 - **Domino** — Complete the official practice challenge; record original lessons.
 - **Silent Monitor** — Complete the official practice challenge; reflect on evidence quality.
@@ -85,14 +84,8 @@ Verify current PT1 resource rules before exam use; do not share exam material or
 
 Complete a permitted practice exercise and write an original reflection without flags or solutions.
 
-## Check your understanding
-
-**Question:** What makes a useful practice note?
-
-<details><summary>Answer</summary>
+## Key takeaway
 
 A concept, your reasoning, verified observations, lessons and source references.
-
-</details>
 
 [Back to handbook](../README.md) · [Official pathway](https://tryhackme.com/path/outline/jrpenetrationtester)
